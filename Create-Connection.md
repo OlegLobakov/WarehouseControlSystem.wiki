@@ -3,7 +3,7 @@ Example of creating a new Dynamics NAV connection.
 There is a published web-service.
 ![](https://github.com/OlegLobakov/WarehouseControlSystem/blob/master/Assets/WikiNewConnection/NewConnectionWebServices.png)
 
-Select **Connection** element in main window.
+Select **Connections** element in main window.
 ![](https://github.com/OlegLobakov/WarehouseControlSystem/blob/master/Assets/WikiNewConnection/NewConnection0.png)
 
 Fill fields like this
