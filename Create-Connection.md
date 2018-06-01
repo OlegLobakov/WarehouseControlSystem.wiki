@@ -1,6 +1,6 @@
 Example of creating a new Dynamics NAV connection.
 
-There is published web-service.
+There is a published web-service.
 ![](https://github.com/OlegLobakov/WarehouseControlSystem/blob/master/Assets/WikiNewConnection/NewConnectionWebServices.png)
 
 Select **Connection** element on main windows
